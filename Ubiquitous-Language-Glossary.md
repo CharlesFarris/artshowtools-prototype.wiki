@@ -1,4 +1,4 @@
-**Artist**: An entity representing the person who created the artwork. An artwork can have zero, one, or many unique **Artists **associated with it.
+**Artist**: An entity representing the person who created the artwork. An artwork can have zero, one, or many unique **Artists** associated with it.
 
 **Artwork**:  A piece of artwork such as a painting, drawing, sculpture, print, etc.
 

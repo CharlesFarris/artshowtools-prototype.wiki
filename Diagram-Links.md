@@ -1,1 +1,1 @@
-[Inventory Domain Model](<iframe width="768" height="432" src="https://miro.com/app/live-embed/uXjVMX46TlY=/?moveToViewport=-848,-614,2910,3553&embedId=643136113131" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>)
+[Inventory Domain Model](https://miro.com/app/live-embed/uXjVMX46TlY=/?moveToViewport=-848,-614,2910,3553&embedId=643136113131" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write)
